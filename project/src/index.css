@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body{
+  font-family : 'poppins',sans-serif;
+  background-color: aliceblue;
+}
+
+@layer utilities{
+
+  .font-poppins{
+    font-family:'poppins',sans-serif ;
+  }
+    .font-fahkwang{
+    font-family:'Fahkwang',sans-serif ;
+  }
+
+
+
+}
